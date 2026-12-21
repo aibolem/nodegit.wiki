@@ -1,5 +1,7 @@
 [Welcome to the nodegit wiki!](https://github.com/aibolem/nodegit/wiki/Home/)
 
+https://github.com/aibolem/nodegit/releases/tag/v0.27.0
+
 
 # NodeGit
 
